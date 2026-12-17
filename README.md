@@ -38,6 +38,7 @@ Full-stack developer with 15+ years of hands-on web development, starting as a f
   <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>
   <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
   <a href="https://wordpress.org/" target="_blank"><img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" /></a>
+  <a href="https://dotnet.microsoft.com/" target="_blank"><img src="https://skillicons.dev/icons?i=dotnet" alt="DotNet" /></a>
 </p>
 
 **Also:** Moodle (architecture and custom plugins), RESTful APIs, prompt engineering, FileMaker.
